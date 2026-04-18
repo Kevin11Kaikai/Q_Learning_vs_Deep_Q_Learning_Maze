@@ -1,0 +1,5 @@
+experiment,episode,success_rate,avg_steps_success,wall_hit_rate,avg_reward,metrics_csv
+none,1200,0.05,1.6,0.6506849315068494,0.458,D:\Year3_Mao_Projects\Reinforcement Learning_Maze\docs\strict_none_window_metrics.csv
+only_1,1200,0.99,18.575757575757574,0.1774110366168128,23.267999999999997,D:\Year3_Mao_Projects\Reinforcement Learning_Maze\docs\strict_only_1_window_metrics.csv
+only_2,1200,0.16,4.5625,0.18666666666666668,4.79954,D:\Year3_Mao_Projects\Reinforcement Learning_Maze\docs\strict_only_2_window_metrics.csv
+imp12,1200,0.91,23.274725274725274,0.05268389662027833,27.25922,D:\Year3_Mao_Projects\Reinforcement Learning_Maze\docs\strict_imp12_window_metrics.csv
